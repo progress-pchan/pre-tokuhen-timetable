@@ -1,0 +1,11 @@
+This product includes timetable data from igarinpiano/pre-tokuhen
+(https://github.com/igarinpiano/pre-tokuhen).
+
+Copyright 2026 Igarin
+
+Licensed under the Apache License, Version 2.0 (the "License");
+see the LICENSE file in this repository.
+
+The timetable data has been transformed and reformatted for display
+in index.html (changes made on 2026-12-02). The original attribution
+notices are retained in this file and in the site footer.
