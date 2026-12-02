@@ -17,3 +17,7 @@
 のデータ（Apache License 2.0）を使用しています。データ更新日: 2026-11-28、期間: 2026-11-30 〜 2027-01-15。
 
 サイト自体は単一の `index.html` のみで動作し、外部リソースを読み込みません。
+
+## ライセンス
+
+時間割データは [igarinpiano/pre-tokuhen](https://github.com/igarinpiano/pre-tokuhen)（Copyright 2026 Igarin）のデータを使用し、表示用に変換しています。データは Apache License 2.0 の下で提供されており、ライセンス本文は `LICENSE`、帰属表示は `NOTICE` に記載しています。出典側の NOTICE は https://github.com/igarinpiano/pre-tokuhen/blob/main/NOTICE を参照してください。
